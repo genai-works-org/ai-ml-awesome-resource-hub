@@ -157,6 +157,7 @@ This repo is your **personal cheat code**: 100+ handpicked and curated resources
 8. [MIMIC-IV Clinical Database](https://physionet.org/content/mimiciv/2.0/)
 9. [World Bank Data](https://data.worldbank.org/)
 10. [Google AI Research](https://ai.google/research/)
+11. [Awesome Embodied AI (202⭐)](https://github.com/fendouai/awesome-embodied-ai): Curated references for robot-learning datasets, benchmarks, simulators, and research.
 
 ---
 
